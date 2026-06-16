@@ -15,6 +15,7 @@ Bem vindo ao meu portifólio. Aqui você encontra os meus projetos de dados e ba
 | **Projeto** | **Descrição** | **Tecnologias** | **Link** |
 | --- | --- | --- | --- |
 | **[Data Engineering](https://github.com/devfelipesantiago/data-engineering)** | Aplicação de conceito de dados utilizando python para processamento e manipulação de dados. | Python, Pandas, NumPy | [Link para o projeto](https://github.com/devfelipesantiago/data-engineering) |
+| **[DW de Vendas](https://github.com/devfelipesantiago/DW-StarSchema)** | Este projeto consiste na construção de um Data Warehouse (DW) utilizando a arquitetura de Star Schema (Esquema Estrela). O projeto realiza a extração, transformação e carga (ETL) de dados a partir de arquivos transacionais em formato CSV e os modela de forma dimensional, criando uma tabela de Fato e múltiplas Dimensões. | Pentaho Data Integration (PDI / Kettle), CSV, SQL | [Link para o projeto](https://github.com/devfelipesantiago/DW-StarSchema) |
 
 ***
 
